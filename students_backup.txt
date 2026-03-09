@@ -1,0 +1,3 @@
+100|Ankit|22|bca
+101|Rahul|23|bsc
+102|Rinku|24|b.com
